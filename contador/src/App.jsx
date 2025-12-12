@@ -28,7 +28,7 @@ function App() {
         </p>
       </div>
       <h4 className="read-the-docs">
-        Clique no botão para aumentar a quantidade de pacientes
+        Clique nesse botão para aumentar a quantidade de pacientes
       </h4>
     </>
   )
